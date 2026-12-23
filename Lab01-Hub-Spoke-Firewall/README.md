@@ -26,7 +26,7 @@ The lab was validated with traffic between `10.1.1.4` (Spoke 1) and `10.2.1.4` (
 
 The objective is to prove that traffic between two private spoke VMs can be routed through a central Azure Firewall and then observed with Azure monitoring tools.
 
-![Lab 1 Azure hub-and-spoke network architecture](Lab01-Hub-Spoke-Firewall/lab01-network-architecture.png)
+![Lab 1 Azure hub-and-spoke network architecture](lab01-network-architecture.png)
 
 Traffic path:
 
@@ -62,7 +62,7 @@ The hub uses `10.0.0.0/16`, including dedicated `AzureFirewallSubnet`, `AzureFir
 │   │   ├── variables.tf
 │   │   ├── outputs.tf
 │   │   └── providers.tf
-│   └── lab01-network-architecture.svg
+│   └── lab01-network-architecture.png
 └── README.md
 ```
 
