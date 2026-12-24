@@ -9,6 +9,8 @@ Lab 1 is an end-to-end Azure hub-and-spoke network security implementation. It b
 
 The lab was validated with traffic between `10.1.1.4` (Spoke 1) and `10.2.1.4` (Spoke 2). The final teardown removes the lab resources to avoid ongoing Azure charges.
 
+[Watch the video walkthrough here](https://www.loom.com/share/2c9ebc20d515456da30a91191a02d64a)
+
 ## Table of Contents
 
 - [1. Objective and Architecture](#1-objective-and-architecture)
