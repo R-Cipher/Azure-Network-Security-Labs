@@ -1,0 +1,37 @@
+# Terraform working directories (providers, modules)
+**/.terraform/
+
+# State files: can contain passwords and resource details in plain text
+*.tfstate
+*.tfstate.*
+
+# Variable values, including admin_password
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Saved plan files: can also contain secrets
+*.tfplan
+tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local overrides and CLI config
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Keys and environment files
+*.pem
+*.key
+.env
+
+# Editor and OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
