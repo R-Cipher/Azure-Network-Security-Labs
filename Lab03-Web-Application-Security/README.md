@@ -29,8 +29,12 @@
 | **Logging** | Firewall log, access log and metrics to Log Analytics (30-day retention) |
 
 > ⚠️ **DVWA is vulnerable on purpose.** Run this only in a subscription you own, and destroy it when you finish.
-
 ---
+## Video Walkthrough
+
+<a href="https://www.loom.com/share/62b78477dbc1432888e0a451d20a398e">
+  <img src="lab03-video-thumbnail.png" alt="Watch the Lab 03 walkthrough: Azure WAF detect vs. block" width="480">
+</a>
 
 ## 📑 Table of Contents
 
